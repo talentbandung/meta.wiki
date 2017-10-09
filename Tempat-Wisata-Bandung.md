@@ -1,0 +1,1 @@
+https://www.google.co.id/destination/map/topsights?q=bandung&sa=X&rlz=1C1CHFX_enID744ID744&stick=H4sIAAAAAAAAAONgVuLUz9U3MKzKybEAALyTYRMNAAAA&tcfs=%5B%5D&site=search&output=search&dest_mid=%2Fm%2F01zll8&ved=0ahUKEwik_5SH0OLWAhVEw7wKHTUWAqEQu7kBCBU
